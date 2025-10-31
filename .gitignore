@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+
+# VS Code settings
+.vscode/
+
+# Face-api model weights (download separately; don't commit large binary weights)
+/public/models/
+
+# Optional lock files
+.pnpm-debug.log
+
+# Misc
+coverage/
+*.local

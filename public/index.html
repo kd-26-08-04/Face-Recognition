@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Face-Only Auth</title>
+  <script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <div class="brand">
+        <div class="logo">FA</div>
+        <div class="brand-text">
+          <h1>FaceAuth Pro</h1>
+          <p class="subtitle">Fast — Private — Seamless</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="card">
+      <div class="video-wrap">
+        <video id="video" autoplay muted playsinline></video>
+        <canvas id="overlay" class="overlay"></canvas>
+      </div>
+
+      <div class="controls">
+        <button id="startVerify" class="btn primary">Verify Face</button>
+
+        <div id="registerSection" class="register hidden">
+          <input type="email" id="email" placeholder="Enter email" required class="input">
+          <button id="startRegister" class="btn">Register Face</button>
+        </div>
+      </div>
+
+      <canvas id="canvas" class="hidden"></canvas>
+
+      <div id="message" class="msg">Models are loading…</div>
+      <div id="userCard" class="user-card hidden" aria-live="polite">
+        <div class="avatar" id="userAvatar">?</div>
+        <div class="user-info">
+          <div class="user-name" id="userName">Welcome</div>
+          <div class="user-email" id="userEmail"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="foot">Ensure your camera is enabled. Slight movement is allowed during capture.</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>    
